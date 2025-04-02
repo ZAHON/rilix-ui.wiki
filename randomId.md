@@ -1,5 +1,9 @@
 Utility function that return random id.
 
+[View source](https://github.com/ZAHON/rilix-ui/tree/main/core/src/utilities/random-id) 
+|
+[Report an issue](https://github.com/ZAHON/rilix-ui/issues/new?title=[randomId]%20Issue)
+
 ## Usage
 
 Utility function `randomId` that generates a random id with prefix. This function is usually used to generates a random id to bind input elements to labels.
