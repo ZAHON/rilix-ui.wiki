@@ -33,3 +33,13 @@
     - [[useUncontrolled]]
 
 </details>
+
+<details open>
+  <summary>
+    <h3>Utilities</h3>
+  </summary>
+
+  - #### State management
+    - [[randomId]]
+
+</details>
