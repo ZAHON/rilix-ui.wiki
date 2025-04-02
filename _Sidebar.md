@@ -6,8 +6,6 @@
   - [[Changelog]]
 </details>
 
-***
-
 <details open>
   <summary>
     <h3>Guides<h3>
@@ -15,8 +13,6 @@
 
   - [[Composition]]
 </details>
-
-<hr />
 
 <details open>
   <summary>
