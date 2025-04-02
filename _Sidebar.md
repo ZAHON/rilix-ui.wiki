@@ -19,7 +19,7 @@
     <h3>Components</h3>
   </summary>
 
-  - #### Forms
+  - Forms
     - Label
 
 </details>
