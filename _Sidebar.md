@@ -10,8 +10,10 @@
 
 <details open>
   <summary>
-    </h3>Guides<h3>
+    <h3>Guides<h3>
   </summary>
+
+  - [[Composition]]
 </details>
 
 <hr />
