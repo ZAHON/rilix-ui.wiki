@@ -10,7 +10,7 @@
 
 <details open>
   <summary>
-    </b>Guides<b>
+    </h3>Guides<h3>
   </summary>
 </details>
 
@@ -18,12 +18,12 @@
 
 <details open>
   <summary>
-    <b>Components</b>
+    <h3>Components</h3>
   </summary>
 
   <details open>
     <summary>
-      <b>Forms</b>
+      <h3>Forms</h3>
     </summary>
 
    - Label
