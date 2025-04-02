@@ -23,7 +23,7 @@
 
   <details open>
     <summary>
-      <h3>Forms</h3>
+      <h4>Forms</h4>
     </summary>
 
    - Label
