@@ -11,3 +11,17 @@
     <b>Guides</b>
   </summary>
 </details>
+
+<details open>
+  <summary>
+    <b>Components</b>
+  </summary>
+
+  <details open>
+    <summary>
+      <b>Forms</b>
+    </summary>
+
+   - Label
+  </details>
+</details>
