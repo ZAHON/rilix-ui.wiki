@@ -6,11 +6,11 @@
   - [[Changelog]]
 </details>
 
-<hr />
+***
 
 <details open>
   <summary>
-    <b>Guides</b>
+    </b>Guides<b>
   </summary>
 </details>
 
