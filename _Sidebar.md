@@ -1,6 +1,6 @@
 <details open>
   <summary>
-    <b>Overview</b>
+    <h3>Overview</h3>
   </summary>
 
   - [[Changelog]]
