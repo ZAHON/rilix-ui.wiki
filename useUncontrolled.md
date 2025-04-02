@@ -1,5 +1,9 @@
 A hook for managing both controlled and uncontrolled state in a component.
 
+[View source](https://github.com/ZAHON/rilix-ui/tree/main/core/src/hooks/use-uncontrolled) 
+|
+[Report an issue](https://github.com/ZAHON/rilix-ui/issues/new?title=[useUncontrolled]%20Issue)
+
 ## Import
 
 ```tsx
