@@ -39,7 +39,6 @@
     <h3>Utilities</h3>
   </summary>
 
-  - #### State management
-    - [[randomId]]
+  - [[randomId]]
 
 </details>
