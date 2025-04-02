@@ -1,5 +1,9 @@
 Renders an accessible label associated with controls.
 
+[View source](https://github.com/ZAHON/rilix-ui/tree/main/core/src/components/label) 
+|
+[Report an issue](https://github.com/ZAHON/rilix-ui/issues/new?title=[Label]%20Issue)
+
 ## Features
 
 - Text selection is prevented when double clicking label.
