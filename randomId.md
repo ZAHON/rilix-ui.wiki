@@ -30,7 +30,7 @@ const Demo = component$(() => {
 
 | Prop     | Type     | Default     | Description                                                                   |
 | -------- | -------- | ----------- | ----------------------------------------------------------------------------- |
-| `prefix` | `string` | `rilix-ui-` | An optional prefix that will be prepended to the generated unique identifier. |
+| `prefix` | `string` | `"rilix-ui-"` | An optional prefix that will be prepended to the generated unique identifier. |
 
 ### Returns
 
