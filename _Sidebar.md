@@ -30,6 +30,7 @@
   </summary>
 
   - #### State management
+    - [[usePrevious]]
     - [[useUncontrolled]]
 
 </details>
