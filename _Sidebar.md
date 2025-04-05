@@ -41,6 +41,7 @@
     <h3>Utilities</h3>
   </summary>
 
+  - [[composeRefs]]
   - [[randomId]]
 
 </details>
