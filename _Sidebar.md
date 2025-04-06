@@ -30,9 +30,10 @@
   </summary>
 
   - #### State management
+    - [[useBoolean]]
+    - [[useId]]
     - [[usePrevious]]
     - [[useUncontrolled]]
-    - [[useId]]
 
 </details>
 
