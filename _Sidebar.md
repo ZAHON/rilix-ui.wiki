@@ -19,6 +19,9 @@
     <h3>Components</h3>
   </summary>
 
+  - #### Data display
+    - [[Aspect Ratio]]
+
   - #### Forms
     - [[Label]]
 
