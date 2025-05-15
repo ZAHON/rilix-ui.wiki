@@ -22,6 +22,9 @@
   - #### Forms
     - [[Label]]
 
+  - #### Utilities
+    - [[Visually Hidden]]
+
 </details>
 
 <details open>
@@ -42,7 +45,9 @@
     <h3>Utilities</h3>
   </summary>
 
+  - [[combineStyle]]
   - [[composeRefs]]
-  - [[randomId]]
+  - [[stringStyleToObject]]
+  - [[visuallyHiddenStyle]]
 
 </details>
