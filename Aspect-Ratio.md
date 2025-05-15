@@ -2,7 +2,7 @@ Displays content within a desired ratio.
 
 [View source](https://github.com/ZAHON/rilix-ui/tree/main/core/src/components/aspect-ratio) 
 |
-[Report an issue](AspectRatio)
+[Report an issue](https://github.com/ZAHON/rilix-ui/issues/new?title=[AspectRatio]%20Issue)
 
 ## Features
 
