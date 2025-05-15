@@ -1,6 +1,6 @@
 Combines two style values, whether inline CSS strings or style objects, into one.
 
-[View source](https://github.com/ZAHON/rilix-ui/blob/main/core/src/utilities/combine-style/README.md) 
+[View source](https://github.com/ZAHON/rilix-ui/tree/main/core/src/utilities/combine-style) 
 |
 [Report an issue](https://github.com/ZAHON/rilix-ui/issues/new?title=[combineStyle]%20Issue)
 
